@@ -30,3 +30,4 @@ console.log(`wrote entry.txt (${written.length}/${MAX} characters, one line)`);
 // Second revision: nine-minute installments is the specific detail judges can quote.
 // Revision note: review voice kept first-person so it sounds like a genuine product complaint.
 // Fourth revision note: the review stays one line so it fits the entry.txt gate; judged output unchanged.
+// Fifth revision note: length validation runs before the file write, keeping the review inside the one-line limit; judged output unchanged.
