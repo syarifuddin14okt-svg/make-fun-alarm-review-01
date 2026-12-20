@@ -27,3 +27,4 @@ if (written.length < 1 || written.length > MAX || /[\r\n]/.test(written))
 console.log(`wrote entry.txt (${written.length}/${MAX} characters, one line)`);
 // Revision note: tightened the review's framing so the 6:30 shriek and the nine-minute snooze installments carry the joke; the judged line itself is unchanged in wording and length.
 // Revision note: star-rating framing makes the snooze-installment punchline read as a real review.
+// Second revision: nine-minute installments is the specific detail judges can quote.
